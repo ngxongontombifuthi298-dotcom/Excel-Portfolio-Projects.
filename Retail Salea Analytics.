@@ -1,0 +1,127 @@
+# Retail Sales Performance Analysis | Excel
+
+## Project Overview
+
+This project explores historical retail transaction data to identify sales trends, understand customer purchasing behaviour, evaluate product performance, and uncover opportunities to improve business performance.
+
+Using Microsoft Excel, the project transforms raw transactional data into meaningful business insights through data cleaning, exploratory data analysis, KPI calculations, PivotTables, charts, and an interactive dashboard.
+
+The analysis uses the **Online Retail II** dataset from the UCI Machine Learning Repository.
+
+## Business Problem
+
+Retail businesses need to understand which products generate the most revenue, when customers purchase, which markets perform best, and how purchasing patterns change over time.
+
+Without effective analysis, it can be difficult to identify underperforming products, recognise seasonal trends, and make informed decisions about inventory, marketing, and customer retention.
+
+This project addresses these challenges by analysing historical sales transactions and presenting the results in an accessible Excel dashboard.
+
+## Dataset Information
+
+- **Dataset:** Online Retail II
+- **Source:** UCI Machine Learning Repository
+- **Business context:** UK-based, registered, non-store online retailer
+- **Period covered:** 1 December 2009 – 9 December 2011
+- **Records:** 1,067,371 transactions
+- **Currency:** British Pounds (£)
+
+
+## Questions Investigated
+
+1. What is the overall sales performance during the period?
+2. How does revenue change over time?
+3. Which products generate the highest revenue?
+4. Which countries contribute most to sales?
+5. What are the monthly and seasonal sales patterns?
+6. How do customer purchasing patterns vary?
+7. Which products and markets may require further investigation?
+
+## Data Preparation and Cleaning
+
+The project considers the following data preparation activities:
+
+- Inspecting the original dataset and its structure.
+- Identifying missing values.
+- Checking for duplicate transaction records.
+- Reviewing negative quantities and cancellation invoices.
+- Checking for invalid or unusual unit prices.
+- Converting transaction dates into consistent date formats.
+- Creating calculated revenue fields.
+- Preparing data for PivotTables and dashboard reporting.
+
+**Revenue calculation:**
+
+`Revenue = Quantity × UnitPrice`
+
+Cancellations, returns, and other exceptional transactions should be identified and handled consistently. The treatment of these records must be documented because it can affect reported revenue.
+
+**Excel data-volume consideration:** The source contains more records than can fit into one Excel worksheet. The analysis should therefore use Power Query and/or the Excel Data Model, or appropriately split the data across worksheets. The original data should not be silently truncated.
+
+## Analysis and Excel Techniques Used
+
+- Data cleaning and transformation
+- Power Query (where used)
+- Excel formulas and calculated fields
+- PivotTables and PivotCharts
+- Monthly and yearly sales analysis
+- Product performance analysis
+- Country-level sales analysis
+- KPI calculations
+- Interactive dashboard design
+- Conditional formatting and data visualisation
+
+## Key Performance Indicators
+
+The dashboard is designed to report relevant measures such as:
+
+- Total revenue
+- Total transactions
+- Total units sold
+- Average order value
+- Revenue by month and year
+- Revenue by country
+- Top-performing products
+
+KPI definitions and transaction filters is documented in the workbook to ensure consistent reporting.
+
+## Key Findings
+
+- **Overall sales performance:** [Insert finding]
+- **Monthly sales trends:** [Insert finding]
+- **Top-performing products:** [Insert finding]
+- **Leading countries:** [Insert finding]
+- **Customer purchasing patterns:** [Insert finding]
+
+## Business Recommendations
+
+Recommendations should be based on the verified analysis. Potential areas for investigation include:
+
+- Prioritising inventory planning around observed sales patterns.
+- Reviewing products with consistently low sales.
+- Investigating the performance of high-revenue markets.
+- Planning promotions around identified seasonal trends.
+- Developing customer retention strategies based on purchasing behaviour.
+
+
+## Tools Used
+
+- Microsoft Excel
+- Power Query (if used)
+- PivotTables
+- PivotCharts
+- Excel formulas
+- Conditional formatting
+- Data visualisation
+
+
+## Data Source and Attribution
+
+Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository.
+
+https://doi.org/10.24432/C5CG6D
+
+The dataset is licensed under CC BY 4.0. Appropriate attribution should be retained when sharing adapted data or analysis.
+
+## Disclaimer
+
+This project is intended for educational and portfolio purposes. The analysis reflects the historical dataset and should not be interpreted as current company performance or official financial reporting.
